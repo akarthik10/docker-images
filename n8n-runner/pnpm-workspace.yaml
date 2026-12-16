@@ -1,0 +1,4 @@
+# Used only while building the image (see Dockerfile): better-sqlite3 uses its
+# bundled prebuilt binary, so its build step stays off.
+allowBuilds:
+  better-sqlite3: false
