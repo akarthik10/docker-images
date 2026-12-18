@@ -11,7 +11,7 @@ USER root
 COPY pnpm-workspace.yaml /opt/runners/extras/pnpm-workspace.yaml
 RUN cd /opt/runners/extras \
  && echo '{"name":"runner-extras","private":true}' > package.json \
- && pnpm add imapflow mailparser @actual-app/api@26.10.0 \
+ && pnpm add imapflow mailparser @actual-app/api@26.12.0 \
  && cd /opt/runners/task-runner-javascript/node_modules \
  && mkdir -p @actual-app \
  && ln -s /opt/runners/extras/node_modules/imapflow imapflow \
