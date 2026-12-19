@@ -3,7 +3,7 @@
 #
 
 FROM restic/restic:0.18.1 AS restic
-FROM rclone/rclone:1.74.3 AS rclone
+FROM rclone/rclone:1.76.1 AS rclone
 
 #
 # Final image
