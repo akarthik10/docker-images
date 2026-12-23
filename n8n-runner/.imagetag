@@ -1,5 +1,5 @@
 #!/bin/bash
 
 # renovate: n8nio/runners
-RUNNERS_VERSION="2.50.19"
+RUNNERS_VERSION="3.8.1"
 echo "$RUNNERS_VERSION-`date +'0.%y%j.%H%M%S'`"
