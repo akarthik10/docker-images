@@ -1,4 +1,4 @@
-FROM n8nio/runners:2.50.16
+FROM n8nio/runners:2.50.19
 USER root
 # Install the extra Code-node modules in their own folder, not with "pnpm add"
 # inside the runner's folder: there, pnpm re-resolves the runner's tree and
