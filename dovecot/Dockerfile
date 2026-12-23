@@ -1,4 +1,4 @@
-FROM debian:12.15-slim
+FROM debian:13.8-slim
 
 ENV container=docker \
     LC_ALL=C
@@ -20,6 +20,8 @@ RUN apt-get -y update && apt-get -y install \
   mkdir /etc/dovecot 
 
 ADD dovecot.conf /etc/dovecot/dovecot.conf
+COPY smoke-test.sh /tmp/smoke-test.sh
+RUN sh /tmp/smoke-test.sh && rm /tmp/smoke-test.sh
 
 EXPOSE 143
 EXPOSE 993
