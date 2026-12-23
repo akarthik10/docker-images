@@ -1,4 +1,4 @@
-FROM n8nio/n8n:1.123.111
+FROM n8nio/n8n:1.123.112
 
 # Copy apk and its deps from Alpine 3.23
 COPY --from=alpine:3.25 /sbin/apk /sbin/apk
